@@ -14,7 +14,7 @@ Deliver a professional and user-friendly dashboard
 ## **Steps Covered** ##
 1. Data Preparation (Excel)
 Structured the dataset into multiple sheets
-Created a unified summary sheet
+,Created a unified summary sheet
 Ensured consistency and clean formatting
 2. Data Cleaning & Transformation
 Imported data into Power BI using Power Query
